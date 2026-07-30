@@ -1,0 +1,10 @@
+ .env
+  *.log
+  node_modules/
+  .venv/
+  __pycache__/
+  .DS_Store
+  Thumbs.db
+  .obsidian/workspace.json
+  .obsidian/workspace-mobile.json
+  .trash/

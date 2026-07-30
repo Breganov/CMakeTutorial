@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Code\C++\CMakeTutorial\cmake-4.4.1-tutorial-source\cmake-4.4.1-tutorial-source\Step1\MathFunctions\MathFunctions.cxx">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\Code\C++\CMakeTutorial\cmake-4.4.1-tutorial-source\cmake-4.4.1-tutorial-source\Step1\MathFunctions\MathFunctions.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Code\C++\CMakeTutorial\cmake-4.4.1-tutorial-source\cmake-4.4.1-tutorial-source\Step1\MathFunctions\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{3B7528F8-DC7D-3DAD-80F0-047EBC0C9D0F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{3BE77870-67F8-33DF-8027-682726884AC6}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
